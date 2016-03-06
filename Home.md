@@ -54,9 +54,11 @@
 
 
 ## todo
-    - WMI 엔진 추가
-    - 디바이스 엔진 추가
-    - Window class (gui) 엔진 추가
-    - CPUID 인스트럭션 처리
-    - 주요 모니터링 API 후킹 여부 확인 --> cuckoo 같은 샌드박스 탐지
-    - load 된 dll 목록을 확인 -> cuckoo 샌드박스 탐지
+각 엔진 및 conf 파일에 필요한 내용 추가하기
+
+    - WMI 엔진 추가 (최성문)
+    - Window class (gui) 엔진 추가 (최성문)
+    - 디바이스 엔진 추가 (유호제)
+    - CPUID 인스트럭션 처리 (차유현)
+    - 주요 모니터링 API 후킹 여부 확인 --> cuckoo 같은 샌드박스 탐지 (박상희)
+    - load 된 dll 목록을 확인 -> cuckoo 샌드박스 탐지 (정황주)
