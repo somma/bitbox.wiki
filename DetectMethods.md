@@ -1,6 +1,14 @@
 # Detect Methods
 
 ## 파일 기반 탐지
+시스템에 특정 파일이 존재하는지 여부를 통해서 가상환경인지 판단한다. 
+
+    예)
+    "C:\\Program Files (x86)\\Parallels\\Parallels Tools\\Services\\prl_tools_service.exe",
+    "C:\\Program Files (x86)\\Parallels\\Parallels Tools\\Services",
+    "C:\\Program Files\\vmware\\vmwaretools",
+    "C:\\Program Files (x86)"
+
 
 ## 드라이버 및 디바이스 이름 기반 탐지
 
