@@ -1,1 +1,21 @@
-테스트
+ACPI(Advanced Configuration and Power Interface) 규격
+- 하드웨어 감지
+- 메인 보드 및 장치 구성
+- 전원 관리
+
+ACPI 표
+-RSDP(루트 시스템 서술 포인터)
+-RSDT(루트 시스템 서술 테이블)
+-DSDT(차별화된 시스템 서술 테이블)
+-XSDT(확장 시스템 서술 테이블)
+-FADT(고정 ACPI 서술 테이블)
+-FACS(펌웨어 ACPI 제어 구조)
+-SBST(스마트 배터리 테이블)
+-ECDT(임베디드 컨트롤러 시동 리소스 테이블)
+-MADT(다중 APIC 서술 테이블)
+-SRAT(시스템 리소스 어피니티 테이블)
+-SLIT(시스템 지역화 거리 정보 테이블)
+-SLIC(소프트웨어 허가 서술 테이블)
+-SSDT(두 번째 시스템 서술자 테이블)
+
+출처 : https://ko.wikipedia.org/wiki/ACPI
