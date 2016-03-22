@@ -1,9 +1,9 @@
-ACPI(Advanced Configuration and Power Interface) 규격
+# ACPI(Advanced Configuration and Power Interface) 규격
 - 하드웨어 감지
 - 메인 보드 및 장치 구성
 - 전원 관리
 
-ACPI 표
+## ACPI 표
 -RSDP(루트 시스템 서술 포인터)
 -RSDT(루트 시스템 서술 테이블)
 -DSDT(차별화된 시스템 서술 테이블)
