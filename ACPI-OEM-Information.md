@@ -1,4 +1,4 @@
-# ACPI(Advanced Configuration and Power Interface) 규격
+# ACPI(Advanced Configuration and Power Interface)
 - 하드웨어 감지
 - 메인 보드 및 장치 구성
 - 전원 관리
