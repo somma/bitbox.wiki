@@ -20,3 +20,7 @@
 
 ## ACPI 정보
 위키 : https://ko.wikipedia.org/wiki/ACPI
+ACPI : http://www.acpi.info/
+인텔 ACPI 관련 링크 : https://acpica.org/
+
+
