@@ -24,6 +24,9 @@
 * 인텔 ACPI 관련 링크 : https://acpica.org/
 
 
-## ACPI 정보
-*GetSystemFirmwareTable 
-  https://msdn.microsoft.com/ko-kr/library/windows/desktop/ms724379(v=vs.85).aspx
+## ACPI 정보 획득
+* GetSystemFirmwareTable 
+  + https://msdn.microsoft.com/ko-kr/library/windows/desktop/ms724379(v=vs.85).aspx
+
+* FirmwareTablesView 뷰어를 이용한 조회
+![](http://www.nextofwindows.com/wp-content/uploads/2013/06/FirmwareTablesView.png)
