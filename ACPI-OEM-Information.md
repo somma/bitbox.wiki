@@ -19,8 +19,11 @@
 * -SSDT(두 번째 시스템 서술자 테이블)
 
 ## ACPI 정보
-위키 : https://ko.wikipedia.org/wiki/ACPI
-ACPI : http://www.acpi.info/
-인텔 ACPI 관련 링크 : https://acpica.org/
+* 위키 : https://ko.wikipedia.org/wiki/ACPI
+* ACPI : http://www.acpi.info/
+* 인텔 ACPI 관련 링크 : https://acpica.org/
 
 
+## ACPI 정보
+*GetSystemFirmwareTable 
+  https://msdn.microsoft.com/ko-kr/library/windows/desktop/ms724379(v=vs.85).aspx
