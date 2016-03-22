@@ -18,4 +18,5 @@
 * -SLIC(소프트웨어 허가 서술 테이블)
 * -SSDT(두 번째 시스템 서술자 테이블)
 
-출처 : https://ko.wikipedia.org/wiki/ACPI
+## ACPI 정보
+위키 : https://ko.wikipedia.org/wiki/ACPI
