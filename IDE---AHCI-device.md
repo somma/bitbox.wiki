@@ -1,11 +1,11 @@
 ### ATA ?
-*개인용 컴퓨터 안에서 HDD, CD-ROM 드라이브와 같은 기억장치를 연결하는 표준 인터페이스
+* 개인용 컴퓨터 안에서 HDD, CD-ROM 드라이브와 같은 기억장치를 연결하는 표준 인터페이스
 
 ### IDE ?  
-*Intergrated Drive Electronics 의 약자로서 CD / DVD, HDD Drive 와 같이 내부 저장장치에 사용되는 인터페이스
+* Intergrated Drive Electronics 의 약자로서 CD / DVD, HDD Drive 와 같이 내부 저장장치에 사용되는 인터페이스
 
 ### AHCI ?
-*Advance Host Controller Interface 의 약자로서 스토리지 드라이버에서 기본 명령어 대기열 및 핫 플러그와 같은 고급 직렬  ATA 기능을 
+* Advance Host Controller Interface 의 약자로서 스토리지 드라이버에서 기본 명령어 대기열 및 핫 플러그와 같은 고급 직렬  ATA 기능을 
 사용할 수 있는 인터페이스
 * 병렬 구조의 ATA(PATA)에서 제공되지 않는 기능(핫 플러깅 등)을 제공하도록 설계된 호스트 버스 어댑터와 같은 시리얼 ATA(SATA) 장치들과 신호를 주고 받을 수 있도록 만든 하드웨어 구조
 
