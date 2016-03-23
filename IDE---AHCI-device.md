@@ -1,39 +1,34 @@
-ATA ?
+### ATA ?
+*개인용 컴퓨터 안에서 HDD, CD-ROM 드라이브와 같은 기억장치를 연결하는 표준 인터페이스
 
-	* 개인용 컴퓨터 안에서 HDD, CD-ROM 드라이브와 같은 기억장치를 연결하는 표준 인터페이스
+### IDE ?  
+*Intergrated Drive Electronics 의 약자로서 CD / DVD, HDD Drive 와 같이 내부 저장장치에 사용되는 인터페이스
 
-
-IDE ?  
-
-	* Intergrated Drive Electronics 의 약자로서 CD / DVD, HDD Drive 와 같이 내부 저장장치에 사용되는 인터페이스
-
-
-AHCI ?
-
-	* Advance Host Controller Interface 의 약자로서 스토리지 드라이버에서 기본 명령어 대기열 및 핫 플러그와 같은 고급 직렬  ATA 기능을 사용할 수 있는 인터페이스
-	* 병렬 구조의 ATA(PATA)에서 제공되지 않는 기능(핫 플러깅 등)을 제공하도록 설계된 호스트 버스 어댑터와 같은 시리얼 ATA(SATA) 장치들과 신호를 주고 받을 수 있도록 만든 하드웨어 구조
+### AHCI ?
+*Advance Host Controller Interface 의 약자로서 스토리지 드라이버에서 기본 명령어 대기열 및 핫 플러그와 같은 고급 직렬  ATA 기능을 
+사용할 수 있는 인터페이스
+* 병렬 구조의 ATA(PATA)에서 제공되지 않는 기능(핫 플러깅 등)을 제공하도록 설계된 호스트 버스 어댑터와 같은 시리얼 ATA(SATA) 장치들과 신호를 주고 받을 수 있도록 만든 하드웨어 구조
 
 
-NCQ ?
+### NCQ ?
+* 전용 명령어 대기열(NCQ)는 AHCI 에서 지원하는 기능이다. 이 기능을 사용하면 ATA 드라이버가 한 번에 2개 이상의 명령을 받아들이며 최적의 효율성을 위해 명령 순서를 동적으로 변경할 수 있다. NCQ를 지원하는 HDD와 함께 NCQ를 사용하면 임의의 작업 부하에 대한 스토리지 성능을 높일 수 있다. ; HDD를 한번에 여러개의 명령어를 보내고 수행함.
 
-	* 전용 명령어 대기열(NCQ)는 AHCI 에서 지원하는 기능이다. 이 기능을 사용하면 ATA 드라이버가 한 번에 2개 이상의 명령을 받아들이며 최적의 효율성을 위해 명령 순서를 동적으로 변경할 수 있다. NCQ를 지원하는 HDD와 함께 NCQ를 사용하면 임의의 작업 부하에 대한 스토리지 성능을 높일 수 있다. ; HDD를 한번에 여러개의 명령어를 보내고 수행함.
+### 핫 스왑 ?
+* 핫 스왑 또는 핫 플로그 라고 하는건 AHCI 및 인텔 매트릭스 스토리지 기술에 지원되는 기능이다. 핫 스왑 기능을 사용하려면 시스템 실행 중에도 장치를 제거하고 삽입할 수 있다. ; 부팅 상태에서도 하드웨어 설치 및 제거 가능
 
+### Windows 7 x64 / windows 7 x86
 
-핫 스왑 ?
-
-	* 핫 스왑 또는 핫 플로그 라고 하는건 AHCI 및 인텔 매트릭스 스토리지 기술에 지원되는 기능이다. 핫 스왑 기능을 사용하려면 시스템 실행 중에도 장치를 제거하고 삽입할 수 있다. ; 부팅 상태에서도 하드웨어 설치 및 제거 가능
-
-Windows 7 x64
-windows 7 x86
 ![](http://cfile23.uf.tistory.com/image/212C5E4056F31F980F618F)
 
 DVD/CD-ROM 드라이브
+
 ![](http://cfile24.uf.tistory.com/image/213CB34056F31F9805D6F0)
 	* HKLM\SYSTEM\ConstrolSet001\Enum\IDE
 	* 
 
 
 디스크 드라이브 
+
 ![](http://cfile24.uf.tistory.com/image/2734964056F31F990A61DD)
 	* HKLM\SYSTEM\CurrentControlSet\services\Disk\Enum 
 	* SCSI\Disk&Ven_VMware_&Prod_VMware_Virtual_S\5&1982005&0&000000
