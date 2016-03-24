@@ -16,7 +16,7 @@
 ### 핫 스왑 ?
 * 핫 스왑 또는 핫 플로그 라고 하는건 AHCI 및 인텔 매트릭스 스토리지 기술에 지원되는 기능이다. 핫 스왑 기능을 사용하려면 시스템 실행 중에도 장치를 제거하고 삽입할 수 있다. ; 부팅 상태에서도 하드웨어 설치 및 제거 가능
 
-### Windows 7 x64 / windows 7 x86
+### Windows 7 x64 / windows 7 x86 (VM Ware)
 
 ![](http://cfile23.uf.tistory.com/image/212C5E4056F31F980F618F)
 
@@ -31,9 +31,24 @@ DVD/CD-ROM 드라이브
 
 ![](http://cfile24.uf.tistory.com/image/2734964056F31F990A61DD)
 	* HKLM\SYSTEM\CurrentControlSet\services\Disk\Enum 
-	* SCSI\Disk&Ven_VMware_&Prod_VMware_Virtual_S\5&1982005&0&000000
+
 
 
 VMWare에서 확인한 결과입니다.
 이미지 생성할 때 가장 기본적으로 설정한 Typical 으로 설치했을 경우입니다. 다음엔 Custom으로 설치하여 IDE가 아닌 AHCI로 설치가 가능한지 확인해보겠습니다.
 
+### Windows 7 x64 / windows 7 x86 (VBox)
+
+DVD/CD-ROM 드라이브
+
+![](http://cfile26.uf.tistory.com/image/2474EE3D56F3A4350B5DF4)
+	* HKLM\SYSTEM\ConstrolSet001\Enum\IDE
+
+
+디스크 드라이브 
+
+![](http://cfile9.uf.tistory.com/image/214E063D56F3A4362614FB)
+	* HKLM\SYSTEM\CurrentControlSet\services\Disk\Enum 
+
+VMWare와 같이 기본적으로 설치했을 경우입니다.
+수동으로 설치했을 경우에는 다르게 설정될 수 있음을 생각하고 더 많이 조사하겠습니다.
