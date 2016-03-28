@@ -52,3 +52,11 @@ DVD/CD-ROM 드라이브
 
 VMWare와 같이 기본적으로 설치했을 경우입니다.
 수동으로 설치했을 경우에는 다르게 설정될 수 있음을 생각하고 더 많이 조사하겠습니다.
+
+### Windows 10 x64 (VBox)
+
+DVD/CD-ROM 드라이브, 디스크 드라이브
+![](http://cfile1.uf.tistory.com/image/2515AD3A56F94117162783)
+	* HKLM\SYSTEM\CurrentControlSet\Enum\SCSI
+
+IDE/AHCI를 진행하면 할 수록 장치 연결 인터페이스 쪽으로 건들 수 밖에 없고, SCSI 도 할 수 밖에 없다고 느껴지네요. win10 x86 도 설치해보고 진행해보겠습니다.
