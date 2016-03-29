@@ -56,7 +56,7 @@ VMWare와 같이 기본적으로 설치했을 경우입니다.
 ### Windows 10 x64 (VBox)
 
 DVD/CD-ROM 드라이브, 디스크 드라이브
-![](http://cfile1.uf.tistory.com/image/2515AD3A56F94117162783)
+![](http://cfile27.uf.tistory.com/image/2561F53A56FA5F6826CCC1)
 	* HKLM\SYSTEM\CurrentControlSet\Enum\SCSI
 
 IDE/AHCI를 진행하면 할 수록 장치 연결 인터페이스 쪽으로 건들 수 밖에 없고, 그럼 거의 모든 인터페이스들(SCSI, PCI 등)을 전부 해야할거 같은 느낌이 드네요.
