@@ -66,4 +66,4 @@
  	   return 0;
 	}
 
-![]http://i65.tinypic.com/3013akl.jpg
+![](http://i65.tinypic.com/3013akl.jpg)
