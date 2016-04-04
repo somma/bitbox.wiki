@@ -1,5 +1,4 @@
 공사중
-#include <windows.h>
 
 struct RawSMBIOSData
 {
