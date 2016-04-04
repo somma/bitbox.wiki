@@ -32,3 +32,36 @@
 
 * FirmwareTablesView 뷰어를 이용한 조회
 ![](http://www.nextofwindows.com/wp-content/uploads/2013/06/FirmwareTablesView.png)
+
+
+## ACPI 정보 획득 예제 코드
+typedef struct acpi_header {
+	char signature[4];
+	int length;
+	char revision;
+	char checksum;
+	char oem_id[4];
+} ACPI_HDR;
+
+
+int main()
+{
+	char *buf = NULL;
+	char oem_id[7];
+	int retVal = 0;
+	ACPI_HDR *p_acpi_hdr = NULL;
+	printf("Getting ACPI inforamtion Program\n");
+
+	retVal = GetSystemFirmwareTable('ACPI', 'PCAF', NULL, 0);
+	if (0 < retVal) {
+		buf = new char[retVal];
+		retVal = GetSystemFirmwareTable('ACPI', 'PCAF', buf, retVal);
+			
+		p_acpi_hdr = (ACPI_HDR *)buf;
+		strncpy_s(oem_id, p_acpi_hdr->oem_id, 6);
+		printf("[%s] : %s\n", "PCAF", oem_id);
+
+		if (buf != NULL) delete[] buf;
+	}
+    return 0;
+}
