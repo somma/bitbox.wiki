@@ -63,3 +63,36 @@ System Management BIOS(SMBIOS)은  컴퓨터의 저장된 BIOS 정보를 읽을 
         DWORD    Length;
         BYTE    SMBIOSTableData[];
     };
+
+## 예제 소스
+
+	typedef struct RawSMBIOSData
+	{
+		BYTE    Used20CallingMethod;
+		BYTE    SMBIOSMajorVersion;
+		BYTE    SMBIOSMinorVersion;
+		BYTE    DmiRevision;
+		DWORD    Length;
+		BYTE    SMBIOSTableData[];
+	}RawSMBIOSData;
+
+
+	int main()
+	{
+		char *buf = NULL;
+		int retVal;
+		RawSMBIOSData *p_bios_data = NULL;
+
+		printf("Get SMBios Info program\n");
+
+		retVal = GetSystemFirmwareTable('RSMB', 'RSMB', 0, NULL);
+		if (0 < retVal) {
+			buf = new char[retVal];
+			retVal = GetSystemFirmwareTable('RSMB', 'RSMB', buf, retVal);
+		
+			p_bios_data = (RawSMBIOSData *)buf;
+			if (retVal != NULL) delete[] buf;
+		}
+		return 0;
+	}
+
