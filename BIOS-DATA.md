@@ -53,6 +53,7 @@ System Management BIOS(SMBIOS)은  컴퓨터의 저장된 BIOS 정보를 읽을 
         127	End-of-Table
         128–255	Available for system- and OEM- specific information
 
+-데이터 구조체
     struct RawSMBIOSData
     {
         BYTE    Used20CallingMethod;
