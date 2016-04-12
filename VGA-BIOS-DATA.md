@@ -7,10 +7,12 @@
 ###VGA카드의 바이오스는?
 - NVIDIA
   * 엔비디아에서 제공하는 바이오스 관리 프로그램(nvflash.exe)를 이용하여 바이오스 펌웨어를 관리할 수 있다.
-  ![](http://i68.tinypic.com/2ebu5c1.png)
+  
+ ![](http://i68.tinypic.com/2ebu5c1.png)
 - ATI
   * ATI에서 제공하는 바이오스 관리 프로그램(atiflash.exe)를 이용하여 바이오스 펌웨어를 관리할 수 있다.
-  ![](http://i66.tinypic.com/2pyq68o.png)
+  
+ ![](http://i66.tinypic.com/2pyq68o.png)
 - INTEL
   * 인텔의 경우, Intel Graphic HD 시리즈의 펌웨어 관련 자료를 얻기가 쉽지 않음
   ![](http://www.nextofwindows.com/wp-content/uploads/2013/06/FirmwareTablesView.png)
