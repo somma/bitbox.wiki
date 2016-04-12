@@ -15,4 +15,5 @@
  ![](http://i66.tinypic.com/2pyq68o.png)
 - INTEL
   * 인텔의 경우, Intel Graphic HD 시리즈의 펌웨어 관련 자료를 얻기가 쉽지 않음
+
   ![](http://www.nextofwindows.com/wp-content/uploads/2013/06/FirmwareTablesView.png)
