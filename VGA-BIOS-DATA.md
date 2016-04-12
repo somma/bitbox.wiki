@@ -1,0 +1,1 @@
+##VGA 바이오스(BIOS) DATA
